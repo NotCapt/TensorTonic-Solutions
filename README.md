@@ -13,18 +13,19 @@ This repository contains my personal solutions to these problems, automatically 
 <!-- tensortonic:start -->
 # NotCapt's TensorTonic Solutions
 
-Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
 <p align="center">
   <img src="https://www.tensortonic.com/api/badge/guacamolee.svg" alt="TensorTonic Verified Solutions" width="100%" />
 </p>
 
-| Problem | Description | Link |
-|---|---|---|
-| Binning | Assign numeric values to ordered bins using supplied boundaries while handling values at interval edges. | https://www.tensortonic.com/problems/binning |
-| Chi-Square Test | Run a chi-square independence test on a contingency table using expected counts and the chi-square statistic. | https://www.tensortonic.com/problems/chi2-independence |
-| RNN Step Forward (Tanh Cell) | Implement one vanilla RNN timestep with affine input and recurrent transforms followed by tanh activation. | https://www.tensortonic.com/problems/rnn-step-forward |
-| Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
+| Problem | Description |
+|---|---|
+| [Binning](https://www.tensortonic.com/problems/binning?utm_source=github&utm_medium=community&utm_campaign=solutions) | Assign numeric values to ordered bins using supplied boundaries while handling values at interval edges. |
+| [Chi-Square Test](https://www.tensortonic.com/problems/chi2-independence?utm_source=github&utm_medium=community&utm_campaign=solutions) | Run a chi-square independence test on a contingency table using expected counts and the chi-square statistic. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
+| [RNN Step Forward (Tanh Cell)](https://www.tensortonic.com/problems/rnn-step-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vanilla RNN timestep with affine input and recurrent transforms followed by tanh activation. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
-View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/guacamolee)
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/guacamolee?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
