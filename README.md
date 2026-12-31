@@ -28,6 +28,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
 | [RNN Step Forward (Tanh Cell)](https://www.tensortonic.com/problems/rnn-step-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vanilla RNN timestep with affine input and recurrent transforms followed by tanh activation. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/guacamolee?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
